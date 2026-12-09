@@ -4,7 +4,7 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="titulo" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=nowrap;fontColor=#111827;fontFamily=Helvetica;" value="&lt;b style=&quot;font-size:26px&quot;&gt;Diagrama de clases — Sistema de gestión EcoTech Solutions&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:14px;color:#4B5563&quot;&gt;Evaluación Sumativa Unidades 2 y 3 · Python (POO) + Oracle FreeSQL con oracledb + APIs de clima e indicadores económicos&lt;/span&gt;" vertex="1">
+        <mxCell id="titulo" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=nowrap;fontColor=#111827;fontFamily=Helvetica;" value="&lt;b style=&quot;font-size:26px&quot;&gt;Diagrama de clases — Sistema de gestión EcoTech Solutions&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:14px;color:#4B5563&quot;&gt;Evaluación 12 (U4) · alineado con el código final (commit 3ef75d8, 23-11-2026) · Python (POO) + Oracle FreeSQL con oracledb + APIs de clima e indicadores económicos&lt;/span&gt;" vertex="1">
           <mxGeometry height="70" width="1050" x="34" y="28" as="geometry" />
         </mxCell>
         <mxCell id="pkg_main" parent="1" style="rounded=1;arcSize=1;absoluteArcSize=1;html=1;fillColor=#F9FAFB;strokeColor=#4B5563;strokeWidth=1.4;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
@@ -17,16 +17,16 @@
           <mxGeometry height="30" width="420" x="94" as="geometry" />
         </mxCell>
         <mxCell id="sistema" parent="pkg_main" style="swimlane;shape=swimlane;html=1;fontStyle=1;align=center;verticalAlign=middle;horizontal=1;startSize=40;collapsible=0;fillColor=#E5E7EB;swimlaneFillColor=#FFFFFF;strokeColor=#4B5563;strokeWidth=1.2;fontSize=12.5;fontColor=#111827;childLayout=0;fontFamily=Helvetica;" value="SistemaEcoTech&lt;br&gt;&lt;span style=&quot;font-weight:normal;font-size:10px;color:#6B7280&quot;&gt;main.py&lt;/span&gt;" vertex="1">
-          <mxGeometry height="240" width="340" x="20" y="38" as="geometry" />
+          <mxGeometry height="225" width="340" x="20" y="38" as="geometry" />
         </mxCell>
-        <mxCell id="sistema_attrs" parent="sistema" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingTop=1;whiteSpace=nowrap;overflow=hidden;fontSize=11;fontColor=#1F2937;rotatable=0;fontFamily=Helvetica;" value="&lt;div style=&quot;line-height:15px&quot;&gt;- __conexion: ConexionBD&lt;br&gt;- __sesion: Sesion&lt;br&gt;- __tarea: TareaProgramada&lt;br&gt;- __cifrado: ServicioCifrado&lt;br&gt;- __clima: ServicioClima&lt;br&gt;- __indicadores: ServicioIndicadores&lt;br&gt;- __repositorios: dict[str, RepositorioCRUD]&lt;/div&gt;" vertex="1">
-          <mxGeometry height="115" width="340" y="40" as="geometry" />
+        <mxCell id="sistema_attrs" parent="sistema" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingTop=1;whiteSpace=nowrap;overflow=hidden;fontSize=11;fontColor=#1F2937;rotatable=0;fontFamily=Helvetica;" value="&lt;div style=&quot;line-height:15px&quot;&gt;- __conexion: ConexionBD&lt;br&gt;- __sesion: Sesion&lt;br&gt;- __cifrado: ServicioCifrado&lt;br&gt;- __clima: ServicioClima&lt;br&gt;- __indicadores: ServicioIndicadores&lt;br&gt;- __repositorios: dict[str, RepositorioCRUD]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="340" y="40" as="geometry" />
         </mxCell>
         <mxCell id="sistema_sep" parent="sistema" style="line;strokeWidth=1;fillColor=none;html=1;strokeColor=#4B5563;rotatable=0;" value="" vertex="1">
-          <mxGeometry height="8" width="340" y="151" as="geometry" />
+          <mxGeometry height="8" width="340" y="136" as="geometry" />
         </mxCell>
         <mxCell id="sistema_meths" parent="sistema" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingTop=1;whiteSpace=nowrap;overflow=hidden;fontSize=11;fontColor=#1F2937;rotatable=0;fontFamily=Helvetica;" value="&lt;div style=&quot;line-height:15px&quot;&gt;+ __init__()&lt;br&gt;+ iniciar_sesion(nombre_usuario: str, contrasena: str): bool&lt;br&gt;+ mostrar_menu(): None&lt;br&gt;+ cerrar_sesion(): None&lt;br&gt;+ ejecutar(): None&lt;/div&gt;" vertex="1">
-          <mxGeometry height="85" width="340" y="155" as="geometry" />
+          <mxGeometry height="85" width="340" y="140" as="geometry" />
         </mxCell>
         <mxCell id="pkg_security" parent="1" style="rounded=1;arcSize=1;absoluteArcSize=1;html=1;fillColor=#FBF9FE;strokeColor=#6D4AA0;strokeWidth=1.4;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
           <mxGeometry height="950" width="310" x="40" y="380" as="geometry" />
@@ -185,16 +185,16 @@
           <mxGeometry height="55" width="280" y="110" as="geometry" />
         </mxCell>
         <mxCell id="clima" parent="pkg_models" style="swimlane;shape=swimlane;html=1;fontStyle=1;align=center;verticalAlign=middle;horizontal=1;startSize=40;collapsible=0;fillColor=#FCE4D4;swimlaneFillColor=#FFFFFF;strokeColor=#C2410C;strokeWidth=1.2;fontSize=12.5;fontColor=#111827;childLayout=0;fontFamily=Helvetica;" value="DatoClima&lt;br&gt;&lt;span style=&quot;font-weight:normal;font-size:10px;color:#6B7280&quot;&gt;dato_clima.py&lt;/span&gt;" vertex="1">
-          <mxGeometry height="210" width="230" x="720" y="988" as="geometry" />
+          <mxGeometry height="225" width="230" x="720" y="988" as="geometry" />
         </mxCell>
-        <mxCell id="clima_attrs" parent="clima" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingTop=1;whiteSpace=nowrap;overflow=hidden;fontSize=11;fontColor=#1F2937;rotatable=0;fontFamily=Helvetica;" value="&lt;div style=&quot;line-height:15px&quot;&gt;- __id_clima: int {readOnly}&lt;br&gt;- __ciudad: str&lt;br&gt;- __temperatura: float&lt;br&gt;- __humedad: int&lt;br&gt;- __estado: str&lt;br&gt;- __fecha_consulta: datetime&lt;br&gt;- __id_proyecto: int&lt;/div&gt;" vertex="1">
-          <mxGeometry height="115" width="230" y="40" as="geometry" />
+        <mxCell id="clima_attrs" parent="clima" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingTop=1;whiteSpace=nowrap;overflow=hidden;fontSize=11;fontColor=#1F2937;rotatable=0;fontFamily=Helvetica;" value="&lt;div style=&quot;line-height:15px&quot;&gt;- __id_clima: int {readOnly}&lt;br&gt;- __ciudad: str&lt;br&gt;- __temperatura: float&lt;br&gt;- __humedad: int&lt;br&gt;- __estado: str&lt;br&gt;- __fecha_consulta: datetime&lt;br&gt;- __id_proyecto: int | None&lt;br&gt;- __probabilidad_lluvia: int&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="230" y="40" as="geometry" />
         </mxCell>
         <mxCell id="clima_sep" parent="clima" style="line;strokeWidth=1;fillColor=none;html=1;strokeColor=#C2410C;rotatable=0;" value="" vertex="1">
-          <mxGeometry height="8" width="230" y="151" as="geometry" />
+          <mxGeometry height="8" width="230" y="166" as="geometry" />
         </mxCell>
         <mxCell id="clima_meths" parent="clima" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingTop=1;whiteSpace=nowrap;overflow=hidden;fontSize=11;fontColor=#1F2937;rotatable=0;fontFamily=Helvetica;" value="&lt;div style=&quot;line-height:15px&quot;&gt;+ __init__(ciudad: str, temperatura: float,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;humedad: int, estado: str)&lt;br&gt;+ es_apto_para_trabajo(): bool&lt;/div&gt;" vertex="1">
-          <mxGeometry height="55" width="230" y="155" as="geometry" />
+          <mxGeometry height="55" width="230" y="170" as="geometry" />
         </mxCell>
         <mxCell id="indicador" parent="pkg_models" style="swimlane;shape=swimlane;html=1;fontStyle=1;align=center;verticalAlign=middle;horizontal=1;startSize=40;collapsible=0;fillColor=#FCE4D4;swimlaneFillColor=#FFFFFF;strokeColor=#C2410C;strokeWidth=1.2;fontSize=12.5;fontColor=#111827;childLayout=0;fontFamily=Helvetica;" value="IndicadorEconomico&lt;br&gt;&lt;span style=&quot;font-weight:normal;font-size:10px;color:#6B7280&quot;&gt;indicador_economico.py&lt;/span&gt;" vertex="1">
           <mxGeometry height="150" width="260" x="1020" y="538" as="geometry" />
@@ -230,40 +230,40 @@
           <mxGeometry height="85" width="270" y="107" as="geometry" />
         </mxCell>
         <mxCell id="servclima" parent="pkg_api" style="swimlane;shape=swimlane;html=1;fontStyle=1;align=center;verticalAlign=middle;horizontal=1;startSize=40;collapsible=0;fillColor=#DCF0E4;swimlaneFillColor=#FFFFFF;strokeColor=#2F7D55;strokeWidth=1.2;fontSize=12.5;fontColor=#111827;childLayout=0;fontFamily=Helvetica;" value="ServicioClima&lt;br&gt;&lt;span style=&quot;font-weight:normal;font-size:10px;color:#6B7280&quot;&gt;servicio_clima.py&lt;/span&gt;" vertex="1">
-          <mxGeometry height="103" width="230" x="410" y="298" as="geometry" />
+          <mxGeometry height="165" width="300" x="410" y="298" as="geometry" />
         </mxCell>
-        <mxCell id="servclima_attrs" parent="servclima" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingTop=1;whiteSpace=nowrap;overflow=hidden;fontSize=11;fontColor=#1F2937;rotatable=0;fontFamily=Helvetica;" value="" vertex="1">
-          <mxGeometry height="8" width="230" y="40" as="geometry" />
+        <mxCell id="servclima_attrs" parent="servclima" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingTop=1;whiteSpace=nowrap;overflow=hidden;fontSize=11;fontColor=#1F2937;rotatable=0;fontFamily=Helvetica;" value="&lt;div style=&quot;line-height:15px&quot;&gt;&lt;u&gt;+ CIUDADES: dict[str, tuple[float, float]]&lt;/u&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="25" width="300" y="40" as="geometry" />
         </mxCell>
         <mxCell id="servclima_sep" parent="servclima" style="line;strokeWidth=1;fillColor=none;html=1;strokeColor=#2F7D55;rotatable=0;" value="" vertex="1">
-          <mxGeometry height="8" width="230" y="44" as="geometry" />
+          <mxGeometry height="8" width="300" y="61" as="geometry" />
         </mxCell>
-        <mxCell id="servclima_meths" parent="servclima" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingTop=1;whiteSpace=nowrap;overflow=hidden;fontSize=11;fontColor=#1F2937;rotatable=0;fontFamily=Helvetica;" value="&lt;div style=&quot;line-height:15px&quot;&gt;+ __init__()&lt;br&gt;+ consultar(parametro: str): DatoClima&lt;br&gt;+ obtener_clima(ciudad: str): DatoClima&lt;/div&gt;" vertex="1">
-          <mxGeometry height="55" width="230" y="48" as="geometry" />
+        <mxCell id="servclima_meths" parent="servclima" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingTop=1;whiteSpace=nowrap;overflow=hidden;fontSize=11;fontColor=#1F2937;rotatable=0;fontFamily=Helvetica;" value="&lt;div style=&quot;line-height:15px&quot;&gt;+ __init__()&lt;br&gt;+ consultar(parametro: str): DatoClima&lt;br&gt;+ obtener_clima(ciudad: str): DatoClima&lt;br&gt;+ obtener_pronostico(ciudad: str):&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;tuple[DatoClima, list[DatoClima]]&lt;br&gt;+ obtener_clima_ciudades(): list[DatoClima]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="300" y="65" as="geometry" />
         </mxCell>
         <mxCell id="servind" parent="pkg_api" style="swimlane;shape=swimlane;html=1;fontStyle=1;align=center;verticalAlign=middle;horizontal=1;startSize=40;collapsible=0;fillColor=#DCF0E4;swimlaneFillColor=#FFFFFF;strokeColor=#2F7D55;strokeWidth=1.2;fontSize=12.5;fontColor=#111827;childLayout=0;fontFamily=Helvetica;" value="ServicioIndicadores&lt;br&gt;&lt;span style=&quot;font-weight:normal;font-size:10px;color:#6B7280&quot;&gt;servicio_indicadores.py&lt;/span&gt;" vertex="1">
-          <mxGeometry height="103" width="300" x="40" y="298" as="geometry" />
+          <mxGeometry height="150" width="300" x="40" y="298" as="geometry" />
         </mxCell>
-        <mxCell id="servind_attrs" parent="servind" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingTop=1;whiteSpace=nowrap;overflow=hidden;fontSize=11;fontColor=#1F2937;rotatable=0;fontFamily=Helvetica;" value="" vertex="1">
-          <mxGeometry height="8" width="300" y="40" as="geometry" />
+        <mxCell id="servind_attrs" parent="servind" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingTop=1;whiteSpace=nowrap;overflow=hidden;fontSize=11;fontColor=#1F2937;rotatable=0;fontFamily=Helvetica;" value="&lt;div style=&quot;line-height:15px&quot;&gt;&lt;u&gt;+ PRINCIPALES: tuple[str, ...] = (&quot;USD&quot;, &quot;EUR&quot;)&lt;/u&gt;&lt;br&gt;&lt;u&gt;+ NOMBRES: dict[str, str]&lt;/u&gt;&lt;br&gt;- __principal_caida_hasta: datetime&lt;/div&gt;" vertex="1">
+          <mxGeometry height="55" width="300" y="40" as="geometry" />
         </mxCell>
         <mxCell id="servind_sep" parent="servind" style="line;strokeWidth=1;fillColor=none;html=1;strokeColor=#2F7D55;rotatable=0;" value="" vertex="1">
-          <mxGeometry height="8" width="300" y="44" as="geometry" />
+          <mxGeometry height="8" width="300" y="91" as="geometry" />
         </mxCell>
         <mxCell id="servind_meths" parent="servind" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingTop=1;whiteSpace=nowrap;overflow=hidden;fontSize=11;fontColor=#1F2937;rotatable=0;fontFamily=Helvetica;" value="&lt;div style=&quot;line-height:15px&quot;&gt;+ __init__()&lt;br&gt;+ consultar(parametro: str): IndicadorEconomico&lt;br&gt;+ obtener_indicador(codigo: str): IndicadorEconomico&lt;/div&gt;" vertex="1">
-          <mxGeometry height="55" width="300" y="48" as="geometry" />
+          <mxGeometry height="55" width="300" y="95" as="geometry" />
         </mxCell>
-        <mxCell id="tarea" parent="pkg_api" style="swimlane;shape=swimlane;html=1;fontStyle=1;align=center;verticalAlign=middle;horizontal=1;startSize=40;collapsible=0;fillColor=#DCF0E4;swimlaneFillColor=#FFFFFF;strokeColor=#2F7D55;strokeWidth=1.2;fontSize=12.5;fontColor=#111827;childLayout=0;fontFamily=Helvetica;" value="TareaProgramada&lt;br&gt;&lt;span style=&quot;font-weight:normal;font-size:10px;color:#6B7280&quot;&gt;tarea_programada.py&lt;/span&gt;" vertex="1">
-          <mxGeometry height="270" width="350" x="150" y="468" as="geometry" />
+        <mxCell id="tarea" parent="pkg_api" style="swimlane;shape=swimlane;html=1;fontStyle=1;align=center;verticalAlign=middle;horizontal=1;startSize=40;collapsible=0;fillColor=#DCF0E4;swimlaneFillColor=#FFFFFF;strokeColor=#2F7D55;strokeWidth=1.2;fontSize=12.5;fontColor=#111827;childLayout=0;fontFamily=Helvetica;" value="CargaInicial&lt;br&gt;&lt;span style=&quot;font-weight:normal;font-size:10px;color:#6B7280&quot;&gt;carga_inicial.py&lt;/span&gt;" vertex="1">
+          <mxGeometry height="150" width="350" x="150" y="540" as="geometry" />
         </mxCell>
-        <mxCell id="tarea_attrs" parent="tarea" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingTop=1;whiteSpace=nowrap;overflow=hidden;fontSize=11;fontColor=#1F2937;rotatable=0;fontFamily=Helvetica;" value="&lt;div style=&quot;line-height:15px&quot;&gt;- __hora: str = &quot;08:00&quot;&lt;br&gt;- __servicio_clima: ServicioClima&lt;br&gt;- __servicio_indicadores: ServicioIndicadores&lt;br&gt;- __repositorio: RepositorioDatoExterno&lt;br&gt;- __proyectos: list[Proyecto]&lt;br&gt;- __ultima_ejecucion: str&lt;br&gt;- __activa: bool&lt;br&gt;- __hilo: threading.Thread&lt;/div&gt;" vertex="1">
-          <mxGeometry height="130" width="350" y="40" as="geometry" />
+        <mxCell id="tarea_attrs" parent="tarea" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingTop=1;whiteSpace=nowrap;overflow=hidden;fontSize=11;fontColor=#1F2937;rotatable=0;fontFamily=Helvetica;" value="&lt;div style=&quot;line-height:15px&quot;&gt;- __servicio_clima: ServicioClima&lt;br&gt;- __servicio_indicadores: ServicioIndicadores&lt;br&gt;- __repositorio: RepositorioDatoExterno&lt;/div&gt;" vertex="1">
+          <mxGeometry height="55" width="350" y="40" as="geometry" />
         </mxCell>
         <mxCell id="tarea_sep" parent="tarea" style="line;strokeWidth=1;fillColor=none;html=1;strokeColor=#2F7D55;rotatable=0;" value="" vertex="1">
-          <mxGeometry height="8" width="350" y="166" as="geometry" />
+          <mxGeometry height="8" width="350" y="91" as="geometry" />
         </mxCell>
-        <mxCell id="tarea_meths" parent="tarea" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingTop=1;whiteSpace=nowrap;overflow=hidden;fontSize=11;fontColor=#1F2937;rotatable=0;fontFamily=Helvetica;" value="&lt;div style=&quot;line-height:15px&quot;&gt;+ __init__(clima: ServicioClima, indicadores: ServicioIndicadores,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;repositorio: RepositorioDatoExterno)&lt;br&gt;+ configurar_proyectos(proyectos: list[Proyecto]): None&lt;br&gt;+ programar(): None&lt;br&gt;+ detener(): None&lt;br&gt;+ ejecutar(): dict&lt;/div&gt;" vertex="1">
-          <mxGeometry height="100" width="350" y="170" as="geometry" />
+        <mxCell id="tarea_meths" parent="tarea" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingTop=1;whiteSpace=nowrap;overflow=hidden;fontSize=11;fontColor=#1F2937;rotatable=0;fontFamily=Helvetica;" value="&lt;div style=&quot;line-height:15px&quot;&gt;+ __init__(clima: ServicioClima, indicadores: ServicioIndicadores,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;repositorio: RepositorioDatoExterno)&lt;br&gt;+ ejecutar(): dict&lt;/div&gt;" vertex="1">
+          <mxGeometry height="55" width="350" y="95" as="geometry" />
         </mxCell>
         <mxCell id="errapi" parent="pkg_api" style="swimlane;shape=swimlane;html=1;fontStyle=1;align=center;verticalAlign=middle;horizontal=1;startSize=52;collapsible=0;fillColor=#DCF0E4;swimlaneFillColor=#FFFFFF;strokeColor=#2F7D55;strokeWidth=1.2;fontSize=12.5;fontColor=#111827;childLayout=0;fontFamily=Helvetica;" value="&lt;span style=&quot;font-weight:normal;font-size:10px;color:#374151&quot;&gt;«exception»&lt;/span&gt;&lt;br&gt;ErrorServicioExterno&lt;br&gt;&lt;span style=&quot;font-weight:normal;font-size:10px;color:#6B7280&quot;&gt;servicio_api.py&lt;/span&gt;" vertex="1">
           <mxGeometry height="117" width="190" x="580" y="78" as="geometry" />
@@ -359,7 +359,7 @@
           <mxGeometry height="85" width="240" y="48" as="geometry" />
         </mxCell>
         <mxCell id="reporeg" parent="pkg_db" style="swimlane;shape=swimlane;html=1;fontStyle=1;align=center;verticalAlign=middle;horizontal=1;startSize=40;collapsible=0;fillColor=#DCE8F7;swimlaneFillColor=#FFFFFF;strokeColor=#2563A8;strokeWidth=1.2;fontSize=12.5;fontColor=#111827;childLayout=0;fontFamily=Helvetica;" value="RepositorioRegistroTiempo&lt;br&gt;&lt;span style=&quot;font-weight:normal;font-size:10px;color:#6B7280&quot;&gt;repositorios.py&lt;/span&gt;" vertex="1">
-          <mxGeometry height="118" width="230" x="992" y="328" as="geometry" />
+          <mxGeometry height="133" width="230" x="992" y="328" as="geometry" />
         </mxCell>
         <mxCell id="reporeg_attrs" parent="reporeg" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingTop=1;whiteSpace=nowrap;overflow=hidden;fontSize=11;fontColor=#1F2937;rotatable=0;fontFamily=Helvetica;" value="" vertex="1">
           <mxGeometry height="8" width="230" y="40" as="geometry" />
@@ -367,8 +367,8 @@
         <mxCell id="reporeg_sep" parent="reporeg" style="line;strokeWidth=1;fillColor=none;html=1;strokeColor=#2563A8;rotatable=0;" value="" vertex="1">
           <mxGeometry height="8" width="230" y="44" as="geometry" />
         </mxCell>
-        <mxCell id="reporeg_meths" parent="reporeg" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingTop=1;whiteSpace=nowrap;overflow=hidden;fontSize=11;fontColor=#1F2937;rotatable=0;fontFamily=Helvetica;" value="&lt;div style=&quot;line-height:15px&quot;&gt;+ insertar(r: RegistroTiempo): int&lt;br&gt;+ buscar_por_id(id: int): RegistroTiempo&lt;br&gt;+ total_horas_proyecto(id: int): float&lt;br&gt;+ actualizar(r: RegistroTiempo): bool&lt;/div&gt;" vertex="1">
-          <mxGeometry height="70" width="230" y="48" as="geometry" />
+        <mxCell id="reporeg_meths" parent="reporeg" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingTop=1;whiteSpace=nowrap;overflow=hidden;fontSize=11;fontColor=#1F2937;rotatable=0;fontFamily=Helvetica;" value="&lt;div style=&quot;line-height:15px&quot;&gt;+ insertar(r: RegistroTiempo): int&lt;br&gt;+ buscar_por_id(id: int): RegistroTiempo&lt;br&gt;+ total_horas_proyecto(id: int): float&lt;br&gt;+ listar_por_empleado(id: int): list&lt;br&gt;+ actualizar(r: RegistroTiempo): bool&lt;/div&gt;" vertex="1">
+          <mxGeometry height="85" width="230" y="48" as="geometry" />
         </mxCell>
         <mxCell id="repousu" parent="pkg_db" style="swimlane;shape=swimlane;html=1;fontStyle=1;align=center;verticalAlign=middle;horizontal=1;startSize=40;collapsible=0;fillColor=#DCE8F7;swimlaneFillColor=#FFFFFF;strokeColor=#2563A8;strokeWidth=1.2;fontSize=12.5;fontColor=#111827;childLayout=0;fontFamily=Helvetica;" value="RepositorioUsuario&lt;br&gt;&lt;span style=&quot;font-weight:normal;font-size:10px;color:#6B7280&quot;&gt;repositorios.py&lt;/span&gt;" vertex="1">
           <mxGeometry height="148" width="265" x="1240" y="328" as="geometry" />
@@ -383,7 +383,7 @@
           <mxGeometry height="100" width="265" y="48" as="geometry" />
         </mxCell>
         <mxCell id="repoext" parent="pkg_db" style="swimlane;shape=swimlane;html=1;fontStyle=1;align=center;verticalAlign=middle;horizontal=1;startSize=40;collapsible=0;fillColor=#DCE8F7;swimlaneFillColor=#FFFFFF;strokeColor=#2563A8;strokeWidth=1.2;fontSize=12.5;fontColor=#111827;childLayout=0;fontFamily=Helvetica;" value="RepositorioDatoExterno&lt;br&gt;&lt;span style=&quot;font-weight:normal;font-size:10px;color:#6B7280&quot;&gt;repositorios.py&lt;/span&gt;" vertex="1">
-          <mxGeometry height="178" width="300" x="1508" y="328" as="geometry" />
+          <mxGeometry height="193" width="300" x="1508" y="328" as="geometry" />
         </mxCell>
         <mxCell id="repoext_attrs" parent="repoext" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingTop=1;whiteSpace=nowrap;overflow=hidden;fontSize=11;fontColor=#1F2937;rotatable=0;fontFamily=Helvetica;" value="" vertex="1">
           <mxGeometry height="8" width="300" y="40" as="geometry" />
@@ -391,8 +391,8 @@
         <mxCell id="repoext_sep" parent="repoext" style="line;strokeWidth=1;fillColor=none;html=1;strokeColor=#2563A8;rotatable=0;" value="" vertex="1">
           <mxGeometry height="8" width="300" y="44" as="geometry" />
         </mxCell>
-        <mxCell id="repoext_meths" parent="repoext" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingTop=1;whiteSpace=nowrap;overflow=hidden;fontSize=11;fontColor=#1F2937;rotatable=0;fontFamily=Helvetica;" value="&lt;div style=&quot;line-height:15px&quot;&gt;+ insertar(dato): int&lt;br&gt;+ buscar_por_id(id: int): object&lt;br&gt;+ actualizar(dato): bool&lt;br&gt;+ guardar_clima(c: DatoClima, id_proyecto: int): int&lt;br&gt;+ ultimo_clima_proyecto(id: int): dict&lt;br&gt;+ guardar_indicador(i: IndicadorEconomico): bool&lt;br&gt;+ buscar_indicador(codigo, fecha): dict&lt;br&gt;+ listar_indicadores(): list&lt;/div&gt;" vertex="1">
-          <mxGeometry height="130" width="300" y="48" as="geometry" />
+        <mxCell id="repoext_meths" parent="repoext" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingTop=1;whiteSpace=nowrap;overflow=hidden;fontSize=11;fontColor=#1F2937;rotatable=0;fontFamily=Helvetica;" value="&lt;div style=&quot;line-height:15px&quot;&gt;+ insertar(dato): int&lt;br&gt;+ buscar_por_id(id: int): object&lt;br&gt;+ actualizar(dato): bool&lt;br&gt;+ guardar_clima(c: DatoClima, id_proyecto: int = None): int&lt;br&gt;+ ultimo_clima_proyecto(id: int): dict&lt;br&gt;+ guardar_indicador(i: IndicadorEconomico): bool&lt;br&gt;+ buscar_indicador(codigo, fecha): dict&lt;br&gt;+ ultimo_indicador(codigo: str): dict&lt;br&gt;+ listar_indicadores(): list&lt;/div&gt;" vertex="1">
+          <mxGeometry height="145" width="300" y="48" as="geometry" />
         </mxCell>
         <mxCell id="pkg_config" parent="1" style="rounded=1;arcSize=1;absoluteArcSize=1;html=1;fillColor=#FFFCF2;strokeColor=#B7791F;strokeWidth=1.4;container=1;collapsible=0;recursiveResize=0;" value="" vertex="1">
           <mxGeometry height="312" width="310" x="40" y="1350" as="geometry" />
@@ -580,13 +580,13 @@
         <mxCell id="e9" edge="1" parent="1" source="proyecto" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;strokeColor=#3F4651;strokeWidth=1.3;endArrow=open;endFill=0;endSize=11;exitX=1.0;exitY=0.4392;exitDx=0;exitDy=0;entryX=0.0;entryY=0.3692;entryDx=0;entryDy=0;" target="clima" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e9_l0" connectable="0" parent="e9" style="edgeLabel;html=1;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#B42318;labelBackgroundColor=none;fontFamily=Helvetica;" value="1" vertex="1">
+        <mxCell id="e9_l0" connectable="0" parent="e9" style="edgeLabel;html=1;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#B42318;labelBackgroundColor=none;fontFamily=Helvetica;" value="0..1" vertex="1">
           <mxGeometry relative="1" x="-0.906" as="geometry">
             <mxPoint y="-9" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="e9_l1" connectable="0" parent="e9" style="edgeLabel;html=1;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#B42318;labelBackgroundColor=none;fontFamily=Helvetica;" value="0..*" vertex="1">
-          <mxGeometry relative="1" x="0.8545" as="geometry">
+          <mxGeometry relative="1" x="0.72" as="geometry">
             <mxPoint y="-9" as="offset" />
           </mxGeometry>
         </mxCell>
@@ -671,7 +671,7 @@
             <mxPoint y="11" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e16" edge="1" parent="1" source="sistema" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;strokeColor=#3F4651;strokeWidth=1.3;endArrow=open;endFill=0;endSize=11;exitX=1.0;exitY=0.3436;exitDx=0;exitDy=0;entryX=1.0;entryY=0.4619;entryDx=0;entryDy=0;" target="tarea" value="">
+        <mxCell id="e16" edge="1" parent="1" source="sistema" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;html=1;strokeColor=#3F4651;strokeWidth=1.3;dashed=1;dashPattern=6 4;endArrow=open;endFill=0;endSize=11;exitX=1.0;exitY=0.3436;exitDx=0;exitDy=0;entryX=1.0;entryY=0.4619;entryDx=0;entryDy=0;" target="tarea" value="">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="2560" y="215" />
@@ -679,17 +679,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="e16_l0" connectable="0" parent="e16" style="edgeLabel;html=1;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#B42318;labelBackgroundColor=none;fontFamily=Helvetica;" value="1" vertex="1">
-          <mxGeometry relative="1" x="-0.9901" as="geometry">
-            <mxPoint y="-9" as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="e16_l1" connectable="0" parent="e16" style="edgeLabel;html=1;resizable=0;points=[];fontSize=12;fontStyle=1;fontColor=#B42318;labelBackgroundColor=none;fontFamily=Helvetica;" value="1" vertex="1">
-          <mxGeometry relative="1" x="0.9901" as="geometry">
-            <mxPoint y="-9" as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="e16_l2" connectable="0" parent="e16" style="edgeLabel;html=1;resizable=0;points=[];fontSize=11;fontStyle=2;fontColor=#374151;labelBackgroundColor=#FFFFFF;fontFamily=Helvetica;" value="programa" vertex="1">
+        <mxCell id="e16_l2" connectable="0" parent="e16" style="edgeLabel;html=1;resizable=0;points=[];fontSize=11;fontStyle=2;fontColor=#374151;labelBackgroundColor=#FFFFFF;fontFamily=Helvetica;" value="«use» ejecuta al iniciar" vertex="1">
           <mxGeometry relative="1" x="-0.4856" as="geometry">
             <mxPoint y="11" as="offset" />
           </mxGeometry>
@@ -793,7 +783,7 @@
             <mxPoint x="9.3" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e24_l2" connectable="0" parent="e24" style="edgeLabel;html=1;resizable=0;points=[];fontSize=11;fontStyle=2;fontColor=#374151;labelBackgroundColor=#FFFFFF;fontFamily=Helvetica;" value="guarda datos (08:00)" vertex="1">
+        <mxCell id="e24_l2" connectable="0" parent="e24" style="edgeLabel;html=1;resizable=0;points=[];fontSize=11;fontStyle=2;fontColor=#374151;labelBackgroundColor=#FFFFFF;fontFamily=Helvetica;" value="guarda datos (al iniciar)" vertex="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="-58.1" as="offset" />
           </mxGeometry>
@@ -926,7 +916,7 @@
         <mxCell id="ley_t2" parent="leyenda" style="text;html=1;fontSize=14;fontColor=#111827;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Helvetica;" value="&lt;b&gt;Notas de implementación&lt;/b&gt;" vertex="1">
           <mxGeometry height="24" width="300" x="12" y="272" as="geometry" />
         </mxCell>
-        <mxCell id="ley_notas" parent="leyenda" style="text;html=1;fontSize=11.5;fontColor=#1F2937;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;spacingLeft=6;fontFamily=Helvetica;" value="&lt;div style=&quot;line-height:16px&quot;&gt;• Cada clase de dominio tiene su propio archivo; los 7 repositorios están en repositorios.py y cada excepción vive junto a la clase que la lanza (AccesoDenegadoError en sesion.py, ErrorServicioExterno en servicio_api.py).&lt;br&gt;• ConexionBD lee usuario, contraseña y DSN de FreeSQL desde .env (a través de ConfiguracionApp); todas las consultas usan parámetros (:id, :nombre) para evitar inyección SQL.&lt;br&gt;• Los repositorios reciben objetos de model/ (o diccionarios) y devuelven diccionarios; RepositorioDatoExterno guarda DatoClima e IndicadorEconomico.&lt;br&gt;• ServicioClima crea DatoClima y ServicioIndicadores crea IndicadorEconomico; ambos implementan consultar(), que es lo que llama TareaProgramada (polimorfismo).&lt;br&gt;• ServicioAPI._obtener_json() usa requests con timeout de 10 s, captura Timeout, ConnectionError y RequestException, valida el código HTTP con _validar_codigo() y lanza ErrorServicioExterno.&lt;br&gt;• AccesoDenegadoError y ErrorServicioExterno heredan de Exception.&lt;br&gt;• SistemaEcoTech obtiene los proyectos con RepositorioProyecto.listar() y se los entrega a TareaProgramada con configurar_proyectos() (ciudad y moneda de cada uno).&lt;br&gt;• El rol de cada usuario se guarda como columna de la tabla USUARIO; sus permisos se arman en Python (Permiso).&lt;br&gt;• Del modelo validado en la Unidad 1 se mantienen las clases de dominio y seguridad; Informe y Exportador (PDF/Excel) quedan fuera del alcance de esta entrega.&lt;/div&gt;" vertex="1">
+        <mxCell id="ley_notas" parent="leyenda" style="text;html=1;fontSize=11.5;fontColor=#1F2937;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;spacingLeft=6;fontFamily=Helvetica;" value="&lt;div style=&quot;line-height:16px&quot;&gt;• Cada clase de dominio tiene su propio archivo; los 7 repositorios están en repositorios.py y cada excepción vive junto a la clase que la lanza (AccesoDenegadoError en sesion.py, ErrorServicioExterno en servicio_api.py).&lt;br&gt;• ConexionBD lee usuario, contraseña y DSN de FreeSQL desde .env (a través de ConfiguracionApp); todas las consultas usan parámetros (:id, :nombre) para evitar inyección SQL.&lt;br&gt;• Los repositorios reciben objetos de model/ (o diccionarios) y devuelven diccionarios; RepositorioDatoExterno guarda DatoClima e IndicadorEconomico.&lt;br&gt;• ServicioClima crea DatoClima y ServicioIndicadores crea IndicadorEconomico; ambos implementan consultar(), que es lo que llama CargaInicial (polimorfismo).&lt;br&gt;• ServicioAPI._obtener_json() usa requests con timeout (10 s clima, 5 s indicadores) y un reintento ante red o 5xx, captura Timeout, ConnectionError y RequestException, valida el código HTTP con _validar_codigo() y lanza ErrorServicioExterno.&lt;br&gt;• AccesoDenegadoError y ErrorServicioExterno heredan de Exception.&lt;br&gt;• SistemaEcoTech ejecuta CargaInicial una vez al iniciar, antes del login: clima de las 10 ciudades de ServicioClima.CIUDADES y dólar/euro; si una API falla se usan los últimos datos guardados.&lt;br&gt;• El rol de cada usuario se guarda como columna de la tabla USUARIO; sus permisos se arman en Python (Permiso).&lt;br&gt;• Del modelo validado en la Unidad 1 se mantienen las clases de dominio y seguridad; Informe y Exportador (PDF/Excel) quedan fuera del alcance de esta entrega.&lt;/div&gt;" vertex="1">
           <mxGeometry height="300" width="584" x="12" y="298" as="geometry" />
         </mxCell>
         <mxCell id="ley_e0" edge="1" parent="1" style="rounded=0;html=1;strokeColor=#3F4651;strokeWidth=1.3;endArrow=open;endFill=0;endSize=11;" value="">
